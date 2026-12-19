@@ -1,0 +1,10 @@
+frist_name='朱'
+second_name='胤燃'
+print(f'我的名字是{frist_name}{second_name}')
+frist_num=3
+second_num=6
+totalnum=frist_num*second_num
+print(f'我的年龄是{totalnum}')
+print(frist_name,second_name,sep='            ')
+#学习使用变量取代和覆盖以及中括号，sep参数
+#学习python第一天七月二十二号
